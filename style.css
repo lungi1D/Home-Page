@@ -1,0 +1,12 @@
+body{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+
+
+p {
+  color: black; 
+  font-size:15px;
+}
